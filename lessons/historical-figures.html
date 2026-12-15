@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Historical Figures: Machine Learning | Ms. Pham's Classroom</title>
+  <meta name="description" content="Students train their own machine learning models, build a laser-cut historical figure that responds, then turn it into a chatbot character.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><g fill="#f4b6c8"><circle cx="20" cy="9" r="8"/><circle cx="30.5" cy="16.6" r="8"/><circle cx="26.5" cy="29" r="8"/><circle cx="13.5" cy="29" r="8"/><circle cx="9.5" cy="16.6" r="8"/></g><circle cx="20" cy="20" r="5.5" fill="#b02f6b"/></svg><span>Ms. Pham's Classroom<small>Technology and design, grades 6 to 8</small></span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../lessons.html" aria-current="page">Lessons</a></li>
+        <li><a href="../showcase.html">Student Showcase</a></li>
+        <li><a href="../about.html">About Me</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p><a href="../lessons.html">&larr; All lessons</a></p>
+        <span class="grade-label">Grades 7–8 · Applied Design Technology</span>
+        <h1 style="margin-top:0.8rem">Historical Figures: Machine Learning</h1>
+        <p class="lead">Students train their own machine learning models, build a laser-cut historical figure that responds, then turn it into a chatbot character.</p>
+      </div>
+    </section>
+    <div class="section">
+      <div class="container lesson-layout">
+        <nav class="lesson-toc" aria-label="On this page">
+          <p class="toc-title">On this page</p>
+          <ol>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#materials">Lesson materials</a></li>
+            <li><a href="#student-work">Student work</a></li>
+            <li><a href="#how-it-went">How it went</a></li>
+            <li><a href="#adapt">Adapt it</a></li>
+          </ol>
+        </nav>
+        <div>
+          <div class="lesson-hero-art"><svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid meet" style="background:#d7ebc9" role="img" aria-label="Illustration: a laser-cut historical figure that moves, next to a chat bubble"><rect width="100%" height="100%" x="0" y="0" fill="#d7ebc9"/><circle cx="60.0" cy="236.0" r="14.0" fill="#ffffff"/><circle cx="73.3" cy="245.7" r="14.0" fill="#ffffff"/><circle cx="68.2" cy="261.3" r="14.0" fill="#ffffff"/><circle cx="51.8" cy="261.3" r="14.0" fill="#ffffff"/><circle cx="46.7" cy="245.7" r="14.0" fill="#ffffff"/><circle cx="60" cy="250" r="7.7" fill="#f4b6c8"/>
+<rect x="95" y="70" width="130" height="190" rx="16" fill="#ffffff" stroke="#2d2a2e" stroke-width="3"/>
+<circle cx="160" cy="120" r="26" fill="#fde7d9" stroke="#2d2a2e" stroke-width="3"/>
+<path d="M134 110 q26 -30 52 0" fill="#2d2a2e"/>
+<path d="M130 160 h60 l10 85 h-80 z" fill="#fbe3ea" stroke="#2d2a2e" stroke-width="3" stroke-linejoin="round"/>
+<g transform="rotate(-35 188 165)"><rect x="184" y="158" width="62" height="15" rx="7" fill="#5c9e3c" stroke="#2d2a2e" stroke-width="3"/></g>
+<circle cx="120" cy="88" r="6" fill="#f6c85f" stroke="#2d2a2e" stroke-width="2"/><circle cx="200" cy="88" r="6" fill="#f6c85f" stroke="#2d2a2e" stroke-width="2"/>
+<path d="M250 50 h110 a18 18 0 0 1 18 18 v44 a18 18 0 0 1 -18 18 h-70 l-24 22 l4 -22 h-20 a18 18 0 0 1 -18 -18 v-44 a18 18 0 0 1 18 -18z" fill="#ffffff" stroke="#b02f6b" stroke-width="3"/>
+<path d="M270 78 h80 M270 98 h55" stroke="#2873b0" stroke-width="5" stroke-linecap="round"/></svg></div>
+
+          <section class="lesson-section" id="overview">
+            <h2><span class="section-num">1</span>Overview</h2>
+            <dl class="facts">
+              <div><dt>Grade</dt><dd>Grades 7–8 · Applied Design Technology</dd></div>
+              <div><dt>Length</dt><dd>About 3 class days of skills, then two projects of about 5 class days each</dd></div>
+              <div><dt>Tools</dt><dd>Teachable Machine, micro:bit, Stretch3, laser cutter, servo and LEDs, Gemini (Gems)</dd></div>
+              <div><dt>Students make</dt><dd>A moving figure from Vietnamese history, and a chatbot version of that figure for a hallway computer</dd></div>
+            </dl>
+            <p>Unit 2 of Applied Design Technology. Students move from AI users to AI creators. They learn to train image, pose and audio models, connect a model to a micro:bit, then work with a partner on two linked projects about an important figure from Vietnamese history (up to 1945).</p>
+            <h3>Three parts</h3>
+<ul><li><strong>Machine learning intro (about 3 class days).</strong> Train image, pose and audio models in Teachable Machine, link a micro:bit to Stretch3 by Bluetooth, and make a model label trigger an LED or servo. Pass or fail, with a short screen recording and three reflection answers.</li><li><strong>Project 1: Build a Figure That Responds.</strong> Research a figure, laser cut them, then train a model so a servo moves their arm or head and lights turn on when a visitor shows a card, a pose or a sound.</li><li><strong>Project 2: Ask the Figure.</strong> Turn the same figure into a chatbot character (a Gemini Gem) on a hallway computer, which tells their story and makes visitors curious about Vietnam's history and culture.</li></ul>
+<div class="callout"><strong>The 4Ds of AI fluency.</strong> Delegation, Description, Discernment and Diligence frame the whole unit. Students decide what the machine does, describe it through labels and data, check its output, and handle data responsibly.</div>
+            <h3>The process</h3>
+            <ol class="timeline"><li><strong>Intro</strong><span>Learn, connect, combine: three models, a micro:bit, and a label that triggers an output.</span></li><li><strong>Project 1</strong><span>Research and bio, A4 paper plan, Illustrator design, laser cut and assemble with servo and LEDs, train, code in Stretch3, record two videos, poster and reflection.</span></li><li><strong>Project 2</strong><span>Fact sheet and world notes, character design, create and test the Gem, fix and retest, peer test, hallway menu tile, poster and reflection.</span></li><li><strong>Checkpoints</strong><span>A pre-break checkpoint, a stranger test and feature freeze, then the final deadline.</span></li></ol>
+          </section>
+
+          <section class="lesson-section" id="materials">
+            <h2><span class="section-num">2</span>Lesson materials</h2>
+            <p>Summaries of the slides, handouts and rubrics I used. Downloadable copies are on the way.</p>
+            <div class="todo">Add download links (PDF or Google copies) for each item below.</div>
+            <ul class="material-list">
+              <li class="material"><h4><span class="tag">Slides</span>Unit 2: Machine learning intro</h4><p>Thirteen slides with speaker notes: a warm-up, what machine learning is (data, learning, prediction), the 4Ds, the unit steps, key dates, vocabulary (data, label, model, prediction, confidence, background), the pass/fail first assignment, how to record, tips for a better model, and diligence with data.</p></li><li class="material"><h4><span class="tag">Slides</span>Project 1: Build a Figure That Responds</h4><p>The eight self-paced steps from research to sharing, and clear rules on AI use: Gemini only, to organize notes and edit the bio (never to write it), and an AI image only if no real picture exists, labeled as AI-generated.</p></li><li class="material"><h4><span class="tag">Slides</span>Project 2: Ask the Figure</h4><p>The six steps of the chatbot project and what the character needs: speaks in first person and says it is a student-made imitation, uses only the students' notes, has curiosity hooks, and every fact has two sources.</p></li><li class="material"><h4><span class="tag">Rubric</span>Rubric</h4><p><div class="todo">Add the Project 1 and Project 2 rubrics.</div></p></li>
+            </ul>
+          </section>
+
+          <section class="lesson-section" id="student-work">
+            <h2><span class="section-num">3</span>Student work</h2>
+            <p>A selection of what students made. Students are named by first name or initials only, and no faces are shown.</p>
+            <div class="gallery">
+              <figure>
+          <div class="photo-slot"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Photo coming soon</div></div>
+          <figcaption><strong>Student first name or initials</strong> · one-line caption</figcaption>
+        </figure>
+              <figure>
+          <div class="photo-slot"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Photo coming soon</div></div>
+          <figcaption><strong>Student first name or initials</strong> · one-line caption</figcaption>
+        </figure>
+              <figure>
+          <div class="photo-slot"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Photo coming soon</div></div>
+          <figcaption><strong>Student first name or initials</strong> · one-line caption</figcaption>
+        </figure>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="how-it-went">
+            <h2><span class="section-num">4</span>How it went</h2>
+            <div class="reflection-grid">
+              <div class="worked"><h3>What worked</h3><div class="todo">What went well with this group?</div></div>
+              <div class="hard"><h3>What was hard</h3><div class="todo">Where did students get stuck?</div></div>
+              <div class="change"><h3>What I'd change</h3><div class="todo">What will you do differently next time?</div></div>
+            </div>
+          </section>
+
+          <section class="lesson-section" id="adapt">
+            <h2><span class="section-num">5</span>Adapt it</h2>
+            <p>Tips for using this lesson in your own classroom:</p>
+            <ul><li>Make the first assignment pass or fail. A model that struggles plus an honest answer about why still passes, which keeps students experimenting.</li><li>Teach the Background class early. Without it, a model has to pick one of your labels even when nothing is happening.</li><li>Variety beats volume: one of the best models came from fewer images against a plain cardboard backdrop.</li><li>Exported model links can be public. Keep faces and voices out of anything shared beyond school, and ask before recording a classmate.</li><li>Review every chatbot character before visitors see it, since students will not be standing next to the computer.</li></ul>
+            <div class="todo">Add any other tips, such as how to run it without a laser cutter or with less time.</div>
+            <div class="button-row"><a class="button secondary" href="../showcase.html">See more student work</a><a class="button secondary" href="../contact.html">Ask me a question</a></div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin:0"><strong>Lan Pham</strong> · Technology and design teacher · Saigon South International School</p>
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../lessons.html">Lessons</a></li>
+        <li><a href="../showcase.html">Student Showcase</a></li>
+        <li><a href="../about.html">About Me</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+      </ul>
+      <p class="license">Lesson materials on this site are free to use and adapt in your own classroom. Student work is shared with permission, using first names or initials only.</p>
+    </div>
+  </footer>
+  <script src="../js/main.js"></script>
+</body>
+</html>
